@@ -1,0 +1,13 @@
+{
+  "prediction_source": "D:\\chrome downloads\\Original_Proposed_Model_Predictions.csv",
+  "threshold": 0.4549999999999999,
+  "threshold_rule": "AI when probability >= locked threshold; equality is AI.",
+  "tie_breaking": "Ascending clip_id after the primary selection criterion.",
+  "average_case": "Correct case whose signed correct-classification margin is closest to the lower median of correct margins.",
+  "excluded_from_cache": [
+    "combined_reference_AI.npz",
+    "NOT_RECORDED_AI.npz"
+  ],
+  "development_speaker_overlap": [],
+  "n_predictions": 14062
+}
